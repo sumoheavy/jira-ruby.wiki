@@ -8,7 +8,7 @@ A simple method to connect the gem to your Jira instance is to create an API tok
 4. Click the _Create API token_ button
 5. Enter a label to name your token
 6. Click the _Create_ button
-7. Copy the token presented in the _ Your new API token_ modal and store securely
+7. Copy the token presented in the _Your new API token_ modal and store securely
 
 ## Configuring Your Client
 
