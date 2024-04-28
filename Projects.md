@@ -37,6 +37,6 @@ project.save({ name: 'Sample Project (Updated)' })
 ## Move a project to the trash
 
 ```ruby
-project = client.Project.find(key)
+project = client.Project.find('SAMPLEPROJECT')
 project.delete
 ```
