@@ -7,4 +7,5 @@ You can configure the gem to connect to Jira in a few ways:
 
 ## Examples
 
+* [Issues](https://github.com/sumoheavy/jira-ruby/wiki/Issues)
 * [Projects](https://github.com/sumoheavy/jira-ruby/wiki/Projects)
