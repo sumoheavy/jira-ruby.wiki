@@ -21,9 +21,6 @@ end
 ## Get issue
 
 ```ruby
-issues = client.Issue.all
-
-issues.each do |issue|
-  puts "#{issue.key} - #{issue.summary}"
-end
+issue = client.Issue.find('TEST-1')
+puts issue
 ```
