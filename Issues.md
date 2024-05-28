@@ -8,6 +8,13 @@ issues.each do |issue|
 end
 ```
 
+## Find a specific issue by key
+
+```ruby
+issue = client.Issue.find('TEST-1')
+puts issue
+```
+
 ## Get all issues for project
 
 ```ruby
@@ -18,9 +25,27 @@ project.issues.each do |issue|
 end
 ```
 
-## Get issue
+## Get field names for issues
 
 ```ruby
-issue = client.Issue.find('TEST-1')
+issue_fields = client.Field.map_fields
+puts issue_fields
+```
+
+## Create an issue
+
+```ruby
+issue = client.Issue.build
+labels = %w[label1 label2]
+issue.save({
+             fields: {
+               summary: 'blarg from in example.rb',
+               project: { key: 'TP' },
+               issuetype: { id: '10004' },
+               labels: labels,
+               priority: { id: '3' }
+             }
+           })
+issue.fetch
 puts issue
 ```
