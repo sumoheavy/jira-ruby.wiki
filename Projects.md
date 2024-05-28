@@ -1,15 +1,5 @@
 See [API documentation](https://developer.atlassian.com/cloud/jira/platform/rest/v2/api-group-projects/#api-group-projects) for available fields.
 
-## Get all projects
-
-```ruby
-projects = client.Project.all
-
-projects.each do |project|
-  puts "Project -> key: #{project.key}, name: #{project.name}"
-end
-```
-
 ## Create a project
 
 ```ruby
@@ -24,14 +14,17 @@ project.save({ key: 'SAMPLEPROJECT',
 
 ```ruby
 project = client.Project.find('SAMPLEPROJECT')
-pp project
+puts project
 ```
 
-## Update a project
+## Get all projects
 
 ```ruby
-project = client.Project.find('SAMPLEPROJECT')
-project.save({ name: 'Sample Project (Updated)' })
+projects = client.Project.all
+
+projects.each do |project|
+  puts "Project -> key: #{project.key}, name: #{project.name}"
+end
 ```
 
 ## Move a project to the trash
@@ -39,4 +32,11 @@ project.save({ name: 'Sample Project (Updated)' })
 ```ruby
 project = client.Project.find('SAMPLEPROJECT')
 project.delete
+```
+
+## Update a project
+
+```ruby
+project = client.Project.find('SAMPLEPROJECT')
+project.save({ name: 'Sample Project (Updated)' })
 ```
